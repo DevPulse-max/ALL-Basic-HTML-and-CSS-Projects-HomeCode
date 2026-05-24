@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Landing Page of html</title>
+    <style>
+        .header{
+            display: flex;
+            justify-content: space-between;
+        }
+        .header ul{
+            display: flex;
+        }
+        .header ul li{
+            list-style: none;
+            padding: 12px;
+            font-size: 18px;
+        }
+        .header ul li a{
+            text-decoration: none;
+        }
+        .hero{
+            padding-top: 45px;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+        .main{
+            padding-top: 30px;
+            display: flex;
+        }
+        .projects{
+            border-right: 2px solid #000000;
+            width: 400px;
+            height: 500px;
+            /* background-color: red; */
+            text-align: center;
+        }
+        .projects-list{
+            justify-items: center;
+        }
+        .projects-list button{
+            font-size: 20px;
+            padding: 24px;
+            display: block;
+            border: none;
+            background: none;
+        }
+        .projects-list button a{
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo"><h2>Your Name</h2></div>
+        <div class="list">
+            <ul>
+                <li><a href="landing-page.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="contact.tml">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <section class="hero">
+        <h1>Developers Journey</h1>
+        <p>Let's grow and develop mid skills together. We are waiting for you!</p>
+    </section>
+    <section class="main" style="background-color: #e9e3e3;">
+        <div class="projects">
+            <h2>Projects</h2>
+            <div class="projects-list">
+                <button><a href="">HTML Only Portfolio</a></button>
+                <button><a href="">Calculator</a></button>
+                <button><a href="">Quiz App</a></button>
+                <button><a href="">CountDown Timer</a></button>
+                <button><a href="">Produt Upcoming Page</a></button>
+            </div>
+        </div>
+        <div class="work-experiencr">
+            <h2>Work Experience</h2>
+            <div>
+                <h3>Roadmap.sh</h3>
+                <p>Solved all the Frontend Projects</p>
+                <a href="">Visit my Portfolio</a>
+            </div>
+            <hr>
+            <div>
+                <h3>Open Source Work</h3>
+                <p>Contributed to 50 OpenSource Projects. Made my own Projects with 200 GitHub Stars</p>
+                <a href="">Visit my GitHub</a>
+            </div>
+        </div>
+        <div class="education">
+            <h2>Education</h2>
+            <div>
+                <h3>Graduation</h3>
+                <p>Graduated with 3.76 out of 4 GCPA. Won Acme Hackatons. Organized 30 sessions.</p>
+                <h3>Course I took</h3>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+                <li>Object Oriented Programming</li>
+            </div>
+        </div>
+    </section>
+    <section class="review">
+        <h2>Reviews from my Teacher
+            <div class="box1">
+                <p>Jon Doe was a brilliant student.</p>
+            </div>
+            <div class="box2">
+                <p>Jon Doe was a brilliant student.</p>
+            </div>
+            <div class="box3">
+                <p>Jon Doe was a brilliant student.</p>
+            </div>
+        </h2>
+    </section>
+    <footer>
+        &copy;Copyright all right reserved - 2026
+    </footer>
+</body>
+</html>
